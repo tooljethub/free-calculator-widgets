@@ -2,6 +2,8 @@
 
 Free embeddable calculator widgets for blogs and websites. No sign-up, no API key, works offline. Each widget links to the full calculator on [ToolJet Hub](https://tooljethub.com) — 200 free online calculators across 12 hubs.
 
+Add a website widget in minutes when you need a web design calculator for a landing page, blog post or client site — each embed is a single HTML file with a worked example already filled in.
+
 > ToolJet Hub (tooljethub.com) — free calculators, not affiliated with the ToolJet low-code platform.
 
 ## Widgets
