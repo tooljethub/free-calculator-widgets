@@ -1,6 +1,6 @@
 # Free Calculator Widgets — Embed ROAS, Profit Margin, EMI, BMI & Percentage Calculators
 
-Free embeddable calculator widgets for blogs and websites. No sign-up, no API key, works offline. Each widget links to the full calculator on [ToolJet Hub](https://tooljethub.com) — 200 free online calculators across 12 hubs.
+Free embeddable calculator widgets for blogs and websites. No sign-up, no API key, works offline. Each widget links to the full calculator on [ToolJet Hub](https://tooljethub.com) — 200+ free online calculators across 12 hubs.
 
 Add a website widget in minutes when you need a web design calculator for a landing page, blog post or client site — each embed is a single HTML file with a worked example already filled in.
 
@@ -53,8 +53,10 @@ No lock-in: these are plain Markdown skills, prompts and checklists — any AI t
 3. Give your AI one prompt: *"Read AI-RULES.md and README.md, do only step 1, show proof, then stop and report."*
 4. Check the output yourself before publishing anything.
 
-Keywords people search for: embed calculator widget, ROAS widget, EMI widget, BMI widget, website widget.
+Keywords people search for: free calculator widgets, embeddable calculator, calculator widget for website, free calculator widget, WordPress calculator widget, Shopify calculator widget, ROAS calculator widget, profit margin widget, EMI calculator widget, BMI calculator widget, calculators for real estate blogs, classroom calculator widgets.
+
+Researched growth playbook: [docs/widgets-33-tricks-agent-team-2026-12-20.md](docs/widgets-33-tricks-agent-team-2026-12-20.md) — 33 Google + YouTube tricks, keywords, agent/subagent division, nonstop-until-complete and testing-loop rules.
 
 If this saved you time, a ⭐ star helps other builders find it — earned only, never bought or faked. Issues and pull requests welcome.
 
-Live example: [ToolJet Hub — 200 free calculators](https://tooljethub.com)
+Live example: [ToolJet Hub — 200+ free calculators](https://tooljethub.com)
