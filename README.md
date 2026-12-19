@@ -27,3 +27,7 @@ See `skills/` (embed-widget, internal-linking, seo-audit) and `docs/free-apis.md
 
 ## Licence
 MIT. Made by Shahaab Yaqoob, ToolJet Hub.
+
+## For AI Agents
+
+Read [AI-RULES.md](AI-RULES.md) and [AGENTS.md](AGENTS.md) first — small steps, testing, and final report rules for Muse and every AI.
