@@ -60,3 +60,16 @@ Researched growth playbook: [docs/widgets-33-tricks-agent-team-2026-12-20.md](do
 If this saved you time, a ⭐ star helps other builders find it — earned only, never bought or faked. Issues and pull requests welcome.
 
 Live example: [ToolJet Hub — 200+ free calculators](https://tooljethub.com)
+## Live embed widgets on tooljethub.com
+
+Five customizable iframe widgets are live (theme, color, size, currency, radius, fields via URL parameters). Copy-paste codes: https://tooljethub.com/calculator-widgets/
+
+| Widget | Live embed |
+|---|---|
+| ROAS Calculator | https://tooljethub.com/embed/roas-calculator/ |
+| Break-Even ROAS Calculator | https://tooljethub.com/embed/break-even-roas-calculator/ |
+| CPM, CPC & CTR Calculator | https://tooljethub.com/embed/cpm-cpc-ctr-calculator/ |
+| CPA & CPL Calculator | https://tooljethub.com/embed/cpa-cpl-calculator/ |
+| Profit Margin Calculator | https://tooljethub.com/embed/profit-margin-calculator/ |
+
+Example: `https://tooljethub.com/embed/profit-margin-calculator/?theme=dark&color=7c3aed&currency=eur&size=lg`
