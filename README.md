@@ -73,3 +73,11 @@ Five customizable iframe widgets are live (theme, color, size, currency, radius,
 | Profit Margin Calculator | https://tooljethub.com/embed/profit-margin-calculator/ |
 
 Example: `https://tooljethub.com/embed/profit-margin-calculator/?theme=dark&color=7c3aed&currency=eur&size=lg`
+
+## Animated demo (demo only) + zero-dependency rule
+
+[`examples/animated-demo.html`](examples/animated-demo.html) is an optional
+demo page with a pinned anime.js count-up. The widgets in `widgets/` stay
+dependency-free single HTML files — no CDN, no library, works offline. The
+rule and its exceptions are documented in
+[`docs/zero-dependency-widget-rule.md`](docs/zero-dependency-widget-rule.md).
