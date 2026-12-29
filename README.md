@@ -92,3 +92,17 @@ text. [llms.txt](llms.txt) gives AI crawlers a short map of this project, and
 [.coderabbit.yaml](.coderabbit.yaml) configures CodeRabbit pull-request review
 when the app is installed. The guides are plain Markdown, usable in
 Muse, Claude Code, Antigravity, Gemini CLI, Cursor, Codex, GitHub Copilot and Windsurf.
+
+## All guides, skills and examples
+
+- [Compatibility, discoverability and growth playbook](docs/compatibility-and-growth.md)
+- [Free APIs guide](docs/free-apis.md) — verified free APIs, one + fallback, no keys in code
+- [GSC long-tail regex strict rule](docs/gsc-long-tail-regex-strict-rule.md)
+- [GSC filters, competitor-gap and easy-rank strict rule](docs/gsc-filters-competitor-gap-strict-rule.md)
+- [ROAS widget builder notes](docs/roas-widget-builder-2026-12-19.md)
+- [33 widget tricks, keywords and agent team rules](docs/widgets-33-tricks-agent-team-2026-12-20.md)
+- [Zero-dependency widget rule](docs/zero-dependency-widget-rule.md)
+- [Agent power routing](docs/agent-power-routing.md) — plan-first workflow for AI agents
+- Skills: [embed-widget](skills/embed-widget/SKILL.md), [internal-linking](skills/internal-linking/SKILL.md), [seo-audit](skills/seo-audit/SKILL.md)
+- Examples: [embed example](examples/embed.html), [animated demo](examples/animated-demo.html)
+- [AI rules](AI-RULES.md), [llms.txt](llms.txt) and [changelog](CHANGELOG.md)
