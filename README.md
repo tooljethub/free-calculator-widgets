@@ -1,5 +1,13 @@
 # Free Calculator Widgets — Embed ROAS, Profit Margin, EMI, BMI & Percentage Calculators
 
+![Demo](assets/demo.svg)
+
+**Try it in 60 seconds:** Open widgets/roas.html and copy the iframe embed
+
+**Who is this for:** anyone who wants a free, practical tool. **What you get:** ready files, worked examples and clear steps. **What it does NOT do:** it does not guarantee ranking, views or income.
+
+**FAQ:** Free? Yes. Sign-up? No. Licence? See LICENSE in this repo.
+
 > **One line:** Drop a free ROAS, profit margin, EMI, BMI or percentage calculator into any page with one iframe — no sign-up, no API key.
 
 ## Quickstart (one command)
